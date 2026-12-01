@@ -7,7 +7,7 @@ Tool: Power BI Desktop
 ## 🧩 Project Description
 This project develops an executive commercial performance dashboard for Andes Retail Group, aimed at analyzing revenue, costs, profitability, and margin performance between 2024 and 2025.
 
-The analysis combines data modeling, Power Query transformations, strategic dashboard design, and executive storytelling to support business decision-making
+The analysis combines data modeling, Power Query transformations, strategic dashboard design, and executive storytelling to support business decision-making.
 
 ## 🎯 Project Objective
 Build a professional dashboard capable of answering the following business question:
