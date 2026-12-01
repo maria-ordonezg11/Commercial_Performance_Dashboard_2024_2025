@@ -1,171 +1,176 @@
-# **📊 Dashboard de Desempeño Comercial 2024–2025**
-Empresa: Andes Retail Group  
-Herramienta: Power BI Desktop
+# **📊 Commercial Performance Dashboard 2024–2025**
+### Executive Power BI dashboard analyzing revenue, profitability, margins, and commercial performance trends across regions, products, and customer segments from 2024 to 2025.
 
-## 🧩 Descripción del Proyecto
-Este proyecto desarrolla un dashboard ejecutivo de desempeño comercial para Andes Retail Group, con el objetivo de analizar la evolución de ingresos, costos, rentabilidad y márgenes entre 2024 y 2025.
+Company: Andes Retail Group  
+Tool: Power BI Desktop
 
-El análisis combina modelado de datos, transformación con Power Query, diseño visual estratégico y narrativa ejecutiva, orientado a la toma de decisiones.
+## 🧩 Project Description
+This project develops an executive commercial performance dashboard for Andes Retail Group, aimed at analyzing revenue, costs, profitability, and margin performance between 2024 and 2025.
 
-## 🎯 Objetivo General
-Construir un dashboard profesional que permita responder:
+The analysis combines data modeling, Power Query transformations, strategic dashboard design, and executive storytelling to support business decision-making
 
-**¿Cómo ha evolucionado el desempeño comercial entre 2024 y 2025 y qué factores explican las variaciones observadas?**
+## 🎯 Project Objective
+Build a professional dashboard capable of answering the following business question:
 
-## 🛠️ Metodología
-### 1. Conexión y Exploración de Datos
-Importación del archivo Excel en Power BI Desktop.
+**How has commercial performance evolved between 2024 and 2025, and which factors explain the observed variations?**
 
-Revisión y corrección de tipos de datos.
+## 🛠️ Methodology
+### 1. Data Connection and Exploration
 
-Identificación de columnas clave para el análisis.
+- Imported the Excel dataset into Power BI Desktop
+- Reviewed and corrected data types
+- Identified key columns for analysis
+- Explored the overall dataset structure
 
-Exploración de la estructura general del dataset.
+### 2. Data Transformation in Power Query
 
-### 2. Transformación en Power Query
-Conversión del campo Fecha_pedido a formato español (Latinoamérica).
+- Converted the Order_Date field to Spanish (Latin America) locale format
+- Corrected numeric data types
+- Created a conditional column: Sales_Level
 
-Corrección de tipos de datos numéricos.
+Rules:
 
-Creación de columna condicional Nivel_Venta:
+- Revenue ≥ 1000 → High Sales
+- Revenue < 1000 → Low Sales
 
-Ingresos ≥ 1000 → Venta Alta
+Additional tasks:
 
-Ingresos < 1000 → Venta Baja
+- Validated data quality using Column Profile View
+- Prepared the dataset for analysis and modeling
 
-Validación de calidad mediante Vista Perfil de Columna.
+### 3. 🧠 Dashboard Design and Planning
+## 🖥️ Overview Page
 
-Preparación del dataset para análisis y modelado.
+Business Question:  
+**How has total revenue evolved between 2024 and 2025?**
 
-### 3. 🧠 Diseño y Planificación del Dashboard
-## 🖥️ Vista Overview
+### Selected KPIs
 
-Pregunta principal:  
-**¿Cómo ha evolucionado el ingreso total entre 2024 y 2025?**
+1. Total Revenue → Primary indicator of commercial performance.
+2. Total Cost → Measures operational efficiency.
+3. Total Profit → Value generated after covering costs.
+4. Profit Margin (%) → Relationship between profit and revenue.
 
-### KPIs seleccionados
-- Ingresos Totales – Indicador principal del desempeño comercial.
+### Visualizations and Business Justification
+- Monthly Revenue Trend (Line Chart)
 
-- Costos Totales – Permite evaluar eficiencia operativa.
+Displays trends, seasonality patterns, and comparisons between 2024 and 2025.
 
-- Rentabilidad Total – Valor generado después de cubrir costos.
+- Revenue by Product Category (Bar Chart)
 
-- Margen (%) – Relación entre rentabilidad e ingresos.
+Highlights categories with the greatest impact on revenue and profitability.
 
-### Visualizaciones y justificación
-- Línea temporal (Ingresos mensuales)
+- Revenue by Customer Type (Bar Chart)
 
-Muestra tendencias, estacionalidad y comparación 2024 vs 2025.
+Evaluates high-value and low-value customer segments.
 
-- Barras por categoría de producto
+- Revenue by Country (Bar Chart)
 
-Identifica categorías con mayor impacto en ingresos y rentabilidad.
+Identifies strong and weak markets.
 
-- Barras por tipo de cliente
+### Visual Hierarchy
+- Dashboard Title: Commercial Performance 2024–2025
+- Primary KPIs displayed as top cards
+- Central time-series chart
+- Comparative charts for categories, countries, and customers
+- Main slicer: Year
 
-Permite evaluar segmentos de alto y bajo valor.
+## 🔍 Detail Page
 
-- Barras geográficas (Ingresos por país)
+Business Question
+**Which factors explain revenue declines, growth, or stability?**
 
-Destaca mercados fuertes y débiles.
+### Visualizations
+- Profitability by Month and Category (Seasonality Analysis)
 
-### Jerarquía visual
-Título: “Desempeño Comercial 2024–2025”
+Identifies peaks, declines, and seasonal behavior across categories.
 
-KPIs principales (tarjetas superiores)
+- Revenue by Country and Region
 
-Gráfico temporal central
+Detects markets driving growth and those limiting performance.
 
-Gráficos comparativos (categorías, países, clientes)
+- Detailed Orders Table (Fact Table)
+Includes:
 
-Segmentador principal: Año
+  Order_ID
+  Customer_ID
+  Year
+  Region
+  Customer Type
+  Sales Level
+  Country
+  Revenue
+  Cost
+  Profit
 
-## 🔍 Vista Detalle
+Purpose:  
+  Audit data quality
+  Identify anomalies
+  Analyze key customers
+  Explain performance variations
+  
+Slicers
 
-Pregunta:  
-**¿Qué factores explican la caída, aumento o estabilidad de los ingresos?**
+  Region
+  Year
 
-### Visualizaciones
-- Gráfico estacional (línea): Rentabilidad por mes y categoría
+## 🧵 Executive Storytelling (SCQA Framework)
+### 🖥️ Overview Page
+**Situation**
+The business's overall performance between 2024 and 2025 is evaluated through revenue, cost, profitability, and margin metrics.
 
-Identifica picos, caídas y estacionalidad por categoría.
+**Complication**
+Revenue shows significant fluctuations and notable differences across countries, categories, and customer segments.
 
-- Barras geográficas: Ingresos por país y región
+**Question**
+How has total revenue evolved, and what factors are influencing these changes?
 
-Detecta mercados que impulsan o frenan el crecimiento.
+**Answer**
+The trend reveals strong seasonality patterns, with peaks and declines explained by variations in key product categories and differences between markets.
 
-- Tabla detallada de pedidos (fact table)  
-Incluye:
+### 🔎 Detail Page
+**Situation**
+Orders, customers, regions, product categories, and monthly performance are analyzed at a granular level.
 
-  ID_Pedido
+**Complication**
+Performance variation is not uniform. Some markets drive growth, while others hinder it.
 
-  ID_Cliente
+**Question**
+Which specific elements explain revenue declines, growth, or stability?
 
-  Año
+**Answer**
+Performance fluctuations are driven by unequal results across countries, category seasonality, and differences between customer segments. The detailed table enables the identification of key customers and high-impact orders.
 
-  Región
+## 💬 Executive Message (Slack – SCQA Framework)
+📊 Commercial Performance Update
 
-  Tipo de cliente
+Team,
 
-  Nivel de venta
+During 2024–2025, we observed significant revenue fluctuations, including a substantial decline during the first half of the period and a recovery toward year-end.
 
-  País
+Growth is primarily driven by Peru and the Sports and Electronics categories, while Colombia and lower-margin customer segments are contributing to declining performance.
 
-  Ingresos
+There are clear opportunities to optimize underperforming regions and further strengthen premium customer segments.
 
-  Costo
+## 🚀 Final Deliverables
+The project can be explored through:
 
-  Rentabilidad
+🔗 Dashboard screenshots included at the end of this repository
 
-Propósito:  
-Auditar datos, identificar anomalías, analizar clientes clave y explicar variaciones.
+✔️ Power BI file included directly in this repository
 
-- Segmentadores
-
-  Región
-
-  Año
-
-## 🧵 Narrativa Ejecutiva (Modelo SCQA)
-### 🖥️ Vista General (Overview)
-S – Situación:  
-El negocio muestra su desempeño global entre 2024 y 2025, considerando ingresos, costos, rentabilidad y margen.
-
-C – Complicación:  
-Los ingresos presentan fluctuaciones relevantes y diferencias entre países, categorías y segmentos.
-
-Q – Pregunta:  
-¿Cómo ha evolucionado el ingreso total y qué factores influyen en esa evolución?
-
-A – Respuesta:  
-La tendencia evidencia estacionalidad marcada, con picos y caídas explicados por variaciones en categorías clave y diferencias entre mercados.
-
-### 🔎 Vista Detalle
-S – Situación:  
-Se analizan pedidos, clientes, regiones, categorías y meses a nivel granular.
-
-C – Complicación:  
-La variación no es uniforme: algunos mercados impulsan el crecimiento mientras otros lo frenan.
-
-Q – Pregunta:  
-¿Qué elementos específicos explican la caída, aumento o estabilidad de los ingresos?
-
-A – Respuesta:  
-Las variaciones se explican por desempeño desigual entre países, estacionalidad por categoría y diferencias entre segmentos de cliente. La tabla detallada permite identificar pedidos y clientes clave.
-
-## 💬 Mensaje Ejecutivo (Slack – Modelo SCQA)
-📊 Actualización de desempeño comercial
-
-Equipo, durante 2024–2025 observamos variaciones importantes en los ingresos, con una caída marcada en el primer semestre y una recuperación hacia fin de año. El crecimiento está impulsado por Perú y las categorías de Deportes/Electrónica, mientras que Colombia y segmentos de bajo margen explican las caídas.
-
-Hay oportunidades claras en optimizar regiones débiles y potenciar segmentos Premium.
-
-## 🚀 Entrega Final
-El proyecto puede consultarse mediante:
-
-🔗 Imágenes al final de este repositorio
-
-✔️ Archivo incluido directamente en este repositorio
+## 🛠️ Skills Demonstrated
+- Power BI
+- Power Query
+- Data Cleaning
+- Data Transformation
+- Data Modeling
+- KPI Design
+- Business Analytics
+- Executive Storytelling (SCQA)
+- Dashboard Design
+- Data Visualization
+- Stakeholder Communication
 
 <p align="center">
   <img src="Vista_General.png" width="700">
